@@ -1,0 +1,9 @@
+{
+  "name": "unlox",
+  "version": "1.0.0",
+  "description": "Movie search app with a local backend",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

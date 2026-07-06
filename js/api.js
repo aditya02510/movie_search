@@ -1,0 +1,1 @@
+export async function searchMovie(t){const r=await fetch(`/api/search?q=${encodeURIComponent(t)}`);if(!r.ok){throw new Error('Search failed');}return r.json();}
